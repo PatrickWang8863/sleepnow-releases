@@ -6,6 +6,6 @@ Android 安装文件。当前只发布测试通道。
 
 - 安装页：https://patrickwang8863.github.io/sleepnow-releases/test/
 - 版本清单：https://patrickwang8863.github.io/sleepnow-releases/test/version.json
-- 安装包：https://patrickwang8863.github.io/sleepnow-releases/test/sleepnow-1.0.0-test.8-a6c9dc3-beta-release.apk
+- 安装包：https://patrickwang8863.github.io/sleepnow-releases/test/sleepnow-1.0.0-test.9-23806a3-beta-release.apk
 
-当前测试版：1.0.0-test.8（versionCode 8）。
+当前测试版：1.0.0-test.9（versionCode 9）。
